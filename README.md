@@ -1,5 +1,5 @@
 ### `🏎️ Do you wanna grow with me??` 
-<img src="https://ifh.cc/g/gSW4Dx.png" width="200" height="200"  align='right'/>
+<img src="https://ifh.cc/g/gSW4Dx.png" width="200" height="200"  align='center'/>
 <a href="https://soobysu.tistory.com/"><img src="https://img.shields.io/badge/Tech%20Blog-11B48A?style=flat-square&logo=Blogger&logoColor=white&link=https://soobysu.tistory.com/"/></a>
 
 
