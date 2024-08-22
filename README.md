@@ -17,4 +17,6 @@ I grow now and I will grow tomorrow
 <a href="https://github.com/sudosoo"><img align="center" style="height:180px" src="https://github-readme-stats.vercel.app/api?username=sudosoo&rank_icon=github&show_icons=true&include_all_commits=true&hide_border=true&icon_color=ffffff&bg_color=00000000&text_bold=true&title_color=ffffff" alt="sudosoo's github stats" /></a>
 <a href="https://github.com/sudosoo"><img align="center" style="height:180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudosoo&layout=compact&hide_border=true&title_color=ffffff&bg_color=00000000" /></a> 
 ##
+
 ### 🔥 Tech Blog
+<a href="https://soobysu.tistory.com/173">[IntelliJ] 윈도우에서 맥os 키 매핑</a></br>Date: 2024.08.22 14:58</br></br><a href="https://soobysu.tistory.com/172">[NAS] 시놀로지 Nas 도메인 설정</a></br>Date: 2024.08.20 16:48</br></br><a href="https://soobysu.tistory.com/171">[Docker] 이미 생성된 컨테이너의 포트 바꾸기</a></br>Date: 2024.08.20 13:03</br></br><a href="https://soobysu.tistory.com/170">[오류노트] Mixed Content: The page at ~</a></br>Date: 2024.08.20 10:28</br></br><a href="https://soobysu.tistory.com/169">[DB] 커버링 인덱스</a></br>Date: 2024.08.07 16:16</br></br>
