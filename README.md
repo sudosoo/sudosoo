@@ -5817,5 +5817,6 @@ I grow now and I will grow tomorrow
 
 
 
+
 ### 🔥 Tech Blog
-<a href="https://soobysu.tistory.com/230">[App] storekit2 / expo 인 앱 아이템 구매 확인 구현 [w.Spring Boot]</a></br>Date: 2025.08.07 17:20</br></br><a href="https://soobysu.tistory.com/229">[App] android 인 앱 아이템 사전 준비</a></br>Date: 2025.08.06 20:11</br></br><a href="https://soobysu.tistory.com/228">[infra] Pinpoint 설치 (with.mac, docker)</a></br>Date: 2025.08.04 14:11</br></br><a href="https://soobysu.tistory.com/227">[App] ios 인 앱 아이템 조회 실패 ( ios 인 앱 결제 체크리스트 )</a></br>Date: 2025.07.17 15:51</br></br><a href="https://soobysu.tistory.com/226">[mac] gemini-cli 설치</a></br>Date: 2025.07.05 12:38</br></br>
+<a href="https://soobysu.tistory.com/231">[Spring] storekit2 / expo 인 앱 아이템 구매 확인 구현 2 (IOS)</a></br>Date: 2025.08.07 19:20</br></br><a href="https://soobysu.tistory.com/230">[App] storekit2 / expo 인 앱 아이템 구매 확인 구현 [w.Spring Boot]</a></br>Date: 2025.08.07 17:20</br></br><a href="https://soobysu.tistory.com/229">[App] android 인 앱 아이템 사전 준비</a></br>Date: 2025.08.06 20:11</br></br><a href="https://soobysu.tistory.com/228">[infra] Pinpoint 설치 (with.mac, docker)</a></br>Date: 2025.08.04 14:11</br></br><a href="https://soobysu.tistory.com/227">[App] ios 인 앱 아이템 조회 실패 ( ios 인 앱 결제 체크리스트 )</a></br>Date: 2025.07.17 15:51</br></br>
