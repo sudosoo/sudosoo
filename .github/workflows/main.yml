@@ -38,5 +38,4 @@ jobs:
           git add .
           git config --local user.email "ljh8651@nate.com"
           git config --local user.name "antidote"
-          git commit -m "Update README.md"
-          git push
+          git diff --cached --quiet || (git commit -m "Update README.md" && git push)
